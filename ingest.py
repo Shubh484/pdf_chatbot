@@ -4,7 +4,7 @@ from utils.embeddings import get_embeddings
 
 from langchain_community.vectorstores import FAISS
 
-documents = load_pdf("data/Gravitation.pdf")
+documents = load_pdf("data/shubh_resume.pdf")
 
 splitter = get_splitter()
 
@@ -18,7 +18,7 @@ db = FAISS.from_documents(
 )
 
 print("Loading PDF...")
-documents = load_pdf("data/Gravitation.pdf")
+documents = load_pdf("data/shubh_resume.pdf")
 
 print("Splitting...")
 chunks = splitter.split_documents(documents)
